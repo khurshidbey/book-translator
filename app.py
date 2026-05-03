@@ -42,7 +42,7 @@ def chunk_text(text, chunk_size=3000):
 # --- TARJIMA FUNKSIYASI ---
 def translate_text(chunks, target_lang, api_key):
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel('gemini-1.5-flash') # Tez va arzon model
+    model = genai.GenerativeModel('gemini-pro')
     
     translated_text = ""
     progress_bar = st.progress(0)
